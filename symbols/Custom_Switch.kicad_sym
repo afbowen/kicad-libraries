@@ -3152,7 +3152,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(property "Reference" "IC"
+		(property "Reference" "U"
 			(at -9.398 11.938 0)
 			(effects
 				(font
