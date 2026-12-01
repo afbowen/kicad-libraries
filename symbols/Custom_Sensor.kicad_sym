@@ -117,57 +117,18 @@
 				(hide yes)
 			)
 		)
-		(symbol "A1230LK-T_0_1"
-			(polyline
-				(pts
-					(xy 7.62 5.08) (xy 7.62 -7.62)
-				)
-				(stroke
-					(width 0.127)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 7.62 -7.62) (xy 33.02 -7.62)
-				)
-				(stroke
-					(width 0.127)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 33.02 5.08) (xy 7.62 5.08)
-				)
-				(stroke
-					(width 0.127)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 33.02 -7.62) (xy 33.02 5.08)
-				)
-				(stroke
-					(width 0.127)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
 		(symbol "A1230LK-T_1_1"
+			(rectangle
+				(start 7.62 2.54)
+				(end 33.02 -5.08)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(pin passive line
 				(at 0 0 0)
 				(length 7.62)
@@ -2130,7 +2091,7 @@
 			(at 14.986 6.35 0)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 1.27 1.27)
 					(thickness 0.3048)
 					(bold yes)
 				)
@@ -2140,7 +2101,7 @@
 			(at 14.986 3.81 0)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 1.27 1.27)
 					(thickness 0.3048)
 					(bold yes)
 				)
@@ -2871,7 +2832,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "U"
-			(at -1.27 21.59 0)
+			(at -1.27 22.86 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -2881,10 +2842,12 @@
 			)
 		)
 		(property "Value" "MCP9601-E/MX"
-			(at -1.27 19.05 0)
+			(at -1.27 20.32 0)
 			(effects
 				(font
 					(size 1.524 1.524)
+					(thickness 0.3048)
+					(bold yes)
 				)
 			)
 		)
@@ -2909,7 +2872,7 @@
 			)
 		)
 		(property "Description" "K-Type Thermocouple ADC (I2C)"
-			(at -1.27 15.24 0)
+			(at -0.762 16.764 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2918,7 +2881,7 @@
 			)
 		)
 		(property "MPN" "MCP9601-E/MX "
-			(at 0 0 0)
+			(at -45.974 -13.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2927,7 +2890,7 @@
 			)
 		)
 		(property "Mfr" "Microchip"
-			(at 0 0 0)
+			(at -45.974 -13.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2936,7 +2899,7 @@
 			)
 		)
 		(property "JLCPCB_PN" "C5229264"
-			(at 0 0 0)
+			(at -45.974 -13.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2945,7 +2908,7 @@
 			)
 		)
 		(property "Package" "MQFN-20"
-			(at 0 0 0)
+			(at -45.974 -13.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2954,7 +2917,7 @@
 			)
 		)
 		(property "Max_Temp" "125℃"
-			(at 0 0 0)
+			(at -45.974 -13.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2980,59 +2943,20 @@
 				(hide yes)
 			)
 		)
-		(symbol "MCP9601_0_1"
-			(polyline
-				(pts
-					(xy -17.78 16.51) (xy -17.78 -19.05)
-				)
-				(stroke
-					(width 0.127)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -17.78 -19.05) (xy 17.78 -19.05)
-				)
-				(stroke
-					(width 0.127)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 17.78 16.51) (xy -17.78 16.51)
-				)
-				(stroke
-					(width 0.127)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 17.78 -19.05) (xy 17.78 16.51)
-				)
-				(stroke
-					(width 0.127)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
 		(symbol "MCP9601_1_1"
+			(rectangle
+				(start -15.24 15.24)
+				(end 15.24 -15.24)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(pin passive line
-				(at -25.4 11.43 0)
+				(at -22.86 12.7 0)
 				(length 7.62)
 				(name "GND"
 					(effects
@@ -3050,7 +2974,7 @@
 				)
 			)
 			(pin passive line
-				(at -25.4 8.89 0)
+				(at -22.86 10.16 0)
 				(length 7.62)
 				(name "VIN+"
 					(effects
@@ -3068,7 +2992,7 @@
 				)
 			)
 			(pin passive line
-				(at -25.4 6.35 0)
+				(at -22.86 7.62 0)
 				(length 7.62)
 				(name "GND"
 					(effects
@@ -3086,7 +3010,7 @@
 				)
 			)
 			(pin passive line
-				(at -25.4 3.81 0)
+				(at -22.86 5.08 0)
 				(length 7.62)
 				(name "VIN-"
 					(effects
@@ -3104,7 +3028,7 @@
 				)
 			)
 			(pin passive line
-				(at -25.4 1.27 0)
+				(at -22.86 2.54 0)
 				(length 7.62)
 				(name "GND"
 					(effects
@@ -3122,7 +3046,7 @@
 				)
 			)
 			(pin passive line
-				(at -25.4 -1.27 0)
+				(at -22.86 0 0)
 				(length 7.62)
 				(name "VSENSE"
 					(effects
@@ -3140,7 +3064,7 @@
 				)
 			)
 			(pin passive line
-				(at -25.4 -3.81 0)
+				(at -22.86 -2.54 0)
 				(length 7.62)
 				(name "SCALERT"
 					(effects
@@ -3158,7 +3082,7 @@
 				)
 			)
 			(pin passive line
-				(at -25.4 -6.35 0)
+				(at -22.86 -5.08 0)
 				(length 7.62)
 				(name "VDD"
 					(effects
@@ -3176,7 +3100,7 @@
 				)
 			)
 			(pin passive line
-				(at -25.4 -8.89 0)
+				(at -22.86 -7.62 0)
 				(length 7.62)
 				(name "OCALERT"
 					(effects
@@ -3194,7 +3118,7 @@
 				)
 			)
 			(pin passive line
-				(at -25.4 -11.43 0)
+				(at -22.86 -10.16 0)
 				(length 7.62)
 				(name "GND"
 					(effects
@@ -3212,7 +3136,7 @@
 				)
 			)
 			(pin passive line
-				(at 25.4 11.43 180)
+				(at 22.86 12.7 180)
 				(length 7.62)
 				(name "GND"
 					(effects
@@ -3230,7 +3154,7 @@
 				)
 			)
 			(pin passive line
-				(at 25.4 8.89 180)
+				(at 22.86 10.16 180)
 				(length 7.62)
 				(name "SDA"
 					(effects
@@ -3248,7 +3172,7 @@
 				)
 			)
 			(pin passive line
-				(at 25.4 6.35 180)
+				(at 22.86 7.62 180)
 				(length 7.62)
 				(name "SCL"
 					(effects
@@ -3266,7 +3190,7 @@
 				)
 			)
 			(pin passive line
-				(at 25.4 3.81 180)
+				(at 22.86 5.08 180)
 				(length 7.62)
 				(name "GND"
 					(effects
@@ -3284,7 +3208,7 @@
 				)
 			)
 			(pin passive line
-				(at 25.4 1.27 180)
+				(at 22.86 2.54 180)
 				(length 7.62)
 				(name "GND"
 					(effects
@@ -3302,7 +3226,7 @@
 				)
 			)
 			(pin passive line
-				(at 25.4 -1.27 180)
+				(at 22.86 0 180)
 				(length 7.62)
 				(name "ADDR"
 					(effects
@@ -3320,7 +3244,7 @@
 				)
 			)
 			(pin passive line
-				(at 25.4 -3.81 180)
+				(at 22.86 -2.54 180)
 				(length 7.62)
 				(name "ALERT4"
 					(effects
@@ -3338,7 +3262,7 @@
 				)
 			)
 			(pin passive line
-				(at 25.4 -6.35 180)
+				(at 22.86 -5.08 180)
 				(length 7.62)
 				(name "ALERT3"
 					(effects
@@ -3356,7 +3280,7 @@
 				)
 			)
 			(pin passive line
-				(at 25.4 -8.89 180)
+				(at 22.86 -7.62 180)
 				(length 7.62)
 				(name "GND"
 					(effects
@@ -3374,7 +3298,7 @@
 				)
 			)
 			(pin passive line
-				(at 25.4 -11.43 180)
+				(at 22.86 -10.16 180)
 				(length 7.62)
 				(name "ALERT2"
 					(effects
@@ -3392,7 +3316,7 @@
 				)
 			)
 			(pin passive line
-				(at 25.4 -13.97 180)
+				(at 22.86 -12.7 180)
 				(length 7.62)
 				(name "ALERT1"
 					(effects
@@ -4439,7 +4363,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "U"
-			(at -12.7 13.7 0)
+			(at -0.762 11.176 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4450,7 +4374,7 @@
 			)
 		)
 		(property "Value" "TMP117AIDRVR"
-			(at -6.35 13.716 0)
+			(at -6.604 8.382 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4535,57 +4459,18 @@
 				(hide yes)
 			)
 		)
-		(symbol "TMP117AIDRVR_0_1"
-			(polyline
-				(pts
-					(xy -10.16 7.62) (xy -10.16 -7.62)
-				)
-				(stroke
-					(width 0.2032)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -10.16 -7.62) (xy 10.16 -7.62)
-				)
-				(stroke
-					(width 0.2032)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 10.16 7.62) (xy -10.16 7.62)
-				)
-				(stroke
-					(width 0.2032)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 10.16 -7.62) (xy 10.16 7.62)
-				)
-				(stroke
-					(width 0.2032)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
 		(symbol "TMP117AIDRVR_1_1"
+			(rectangle
+				(start -10.16 7.62)
+				(end 10.16 -7.62)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(pin passive line
 				(at -15.24 5.08 0)
 				(length 5.08)

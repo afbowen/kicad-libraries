@@ -379,54 +379,6 @@
 			)
 		)
 		(symbol "TCAN3403DDFRQ1_0_1"
-			(polyline
-				(pts
-					(xy -10.16 13.97) (xy -10.16 -6.35)
-				)
-				(stroke
-					(width 0.2032)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -10.16 -6.35) (xy 10.16 -6.35)
-				)
-				(stroke
-					(width 0.2032)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 10.16 13.97) (xy -10.16 13.97)
-				)
-				(stroke
-					(width 0.2032)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 10.16 -6.35) (xy 10.16 13.97)
-				)
-				(stroke
-					(width 0.2032)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(pin input line
 				(at -15.24 11.43 0)
 				(length 5.08)
@@ -537,6 +489,17 @@
 			)
 		)
 		(symbol "TCAN3403DDFRQ1_1_1"
+			(rectangle
+				(start -10.16 13.97)
+				(end 10.16 -6.35)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(pin input line
 				(at -15.24 -3.81 0)
 				(length 5.08)
