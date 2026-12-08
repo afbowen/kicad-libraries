@@ -52,6 +52,7 @@
 	(property "MPN" "USBLC6-2SC6"
 		(at 0 0 0)
 		(layer "F.SilkS")
+		(hide yes)
 		(uuid "6e55ea8e-860d-4227-b5c3-f75a9c42b47d")
 		(effects
 			(font
@@ -63,6 +64,7 @@
 	(property "Mfr" "STM"
 		(at 0 0 0)
 		(layer "F.SilkS")
+		(hide yes)
 		(uuid "c8aea6f7-b4f8-4c38-ac7e-04095938b7f0")
 		(effects
 			(font
@@ -74,6 +76,7 @@
 	(property "JLCPCB_PN" "C7519"
 		(at 0 0 0)
 		(layer "F.SilkS")
+		(hide yes)
 		(uuid "09d3d516-2647-413d-8eca-1c02d94bbfb4")
 		(effects
 			(font
@@ -85,6 +88,7 @@
 	(property "Max_Temp" "125℃"
 		(at 0 0 0)
 		(layer "F.SilkS")
+		(hide yes)
 		(uuid "12e2f654-d66e-4fa6-89bb-44bcf7d6b863")
 		(effects
 			(font
@@ -96,6 +100,7 @@
 	(property "Package" "SOT-23-6"
 		(at 0 0 0)
 		(layer "F.SilkS")
+		(hide yes)
 		(uuid "9f64b419-6de8-420b-8ca1-97dd097b9345")
 		(effects
 			(font
@@ -126,8 +131,8 @@
 		(uuid "6ef9cfd8-c5f3-47c4-957b-3179bb06c7f0")
 	)
 	(fp_circle
-		(center -2.555 -0.945)
-		(end -2.455 -0.945)
+		(center -2 -1.5)
+		(end -1.9 -1.5)
 		(stroke
 			(width 0.2)
 			(type solid)
@@ -215,17 +220,6 @@
 		)
 		(layer "F.Fab")
 		(uuid "cef8869c-c6ff-40d9-b713-b8c43bd8a9d5")
-	)
-	(fp_circle
-		(center -2.555 -0.945)
-		(end -2.455 -0.945)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill no)
-		(layer "F.Fab")
-		(uuid "557ff42d-b052-4bb3-b961-f7a88633c5b6")
 	)
 	(pad "1" smd roundrect
 		(at -1.255 -0.95)
