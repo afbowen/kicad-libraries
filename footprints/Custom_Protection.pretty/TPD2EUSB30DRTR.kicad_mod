@@ -135,26 +135,6 @@
 		(uuid "2b2c5c28-9652-4b61-bace-080d78016847")
 	)
 	(fp_line
-		(start -0.164998 0)
-		(end 0.165001 0)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "f2836d5d-1a1e-40af-a65e-3dab0efcc30f")
-	)
-	(fp_line
-		(start 0 0.165001)
-		(end 0 -0.165001)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "b53b9a56-14e2-47fb-8b4f-0efb4853b494")
-	)
-	(fp_line
 		(start 0.650001 0.900001)
 		(end 0.650001 -0.900001)
 		(stroke
