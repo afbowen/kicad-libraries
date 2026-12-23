@@ -1,0 +1,229 @@
+(footprint "TPD2EUSB30DRTR"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(tags "TPD2EUSB30DRTR ")
+	(property "Reference" "REF**"
+		(at 0.1 -1.9 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "e9e2cfd8-89d2-431d-8085-5836e771e7ac")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "DRT0003A"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "f2a1c23f-9923-485d-bad9-e5b57af9b896")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e48de1b6-cd51-4598-a834-1efaf7bd7cf2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7328d448-497a-40be-a73f-625370aafec3")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -0.675 -0.575)
+		(end -0.449999 -0.575)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2021d43f-0e65-4566-8bb5-58f1775fe8fa")
+	)
+	(fp_line
+		(start -0.675 -0.05)
+		(end -0.675 -0.575)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2cf1bd9c-2c8c-4e54-816e-e938bffa658b")
+	)
+	(fp_line
+		(start 0.449999 -0.575)
+		(end 0.675 -0.575)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ca46d8e2-3f18-4a06-857e-c7b4936772cc")
+	)
+	(fp_line
+		(start 0.675 -0.05)
+		(end 0.675 -0.575)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "57932048-4cdd-4e63-8a95-cfdb4e62e202")
+	)
+	(fp_circle
+		(center -0.799998 0.575)
+		(end -0.749998 0.575)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "798f285d-5a6d-42e4-9a56-acc486876386")
+	)
+	(fp_line
+		(start -0.650001 -0.900001)
+		(end 0.650001 -0.900001)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b6eab034-8cbe-4397-9625-c9d4eae86775")
+	)
+	(fp_line
+		(start -0.650001 0.900001)
+		(end -0.650001 -0.900001)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "99a261c3-c528-4e35-9f73-1cb083712b2b")
+	)
+	(fp_line
+		(start -0.650001 0.900001)
+		(end 0.650001 0.900001)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2b2c5c28-9652-4b61-bace-080d78016847")
+	)
+	(fp_line
+		(start 0.650001 0.900001)
+		(end 0.650001 -0.900001)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "fe69b60f-f812-4324-aaa4-0aa366d4680b")
+	)
+	(fp_line
+		(start -0.525 -0.425)
+		(end 0.525 -0.425)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1d66e178-ee40-44a6-987c-c6bd9332ed4d")
+	)
+	(fp_line
+		(start -0.525 0.425)
+		(end -0.525 -0.425)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "164bb108-100b-4a8a-abe9-7449be481ee6")
+	)
+	(fp_line
+		(start -0.525 0.425)
+		(end 0.525 0.425)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "03b09f15-fd4e-48ca-8fd4-da5c487950f5")
+	)
+	(fp_line
+		(start 0.525 0.425)
+		(end 0.525 -0.425)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7b8f6b71-1f8f-42d4-8cab-3ff742680c7a")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "ed85d131-0f42-4850-ad3c-f70f088eeb01")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.349999 0.575)
+		(size 0.299999 0.449999)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b34b8857-adb7-4fd6-a240-7e36633f5979")
+	)
+	(pad "2" smd rect
+		(at 0.349999 0.575)
+		(size 0.299999 0.449999)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "003e6bbd-0014-4080-983b-c3d7f2822194")
+	)
+	(pad "3" smd rect
+		(at 0 -0.575)
+		(size 0.299999 0.449999)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "589cfe9e-bc69-4c35-8a81-9ea0adee2a7c")
+	)
+	(embedded_fonts no)
+	(model "${KICAD_LIB}/3dmodels/TPD2EUSB30DRTR.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -90)
+		)
+	)
+)
